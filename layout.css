@@ -1,0 +1,71 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 5px;
+}
+
+header {
+  background-color: rgb(88, 28, 143);
+  width: 100%;
+  height: 10vh;
+}
+
+main {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+section {
+  width: 20%;
+  height: 75vh;
+}
+
+p {
+  background-color: rgb(244, 104, 197);
+  height: 15%;
+  width: 100%;
+  margin: 5px;
+}
+
+aside {
+  background-color: pink;
+  height: 98%;
+  width: 95%;
+  margin: 5px;
+}
+
+footer {
+  background-color: rgb(245, 211, 168);
+  height: 10vh;
+  width: 100%;
+}
+
+@media screen and (max-width: 500px) {
+  main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 13rem;
+  }
+
+  .section1 {
+    height: 30vh;
+    width: 98%;
+  }
+
+  .section2 {
+    height: 15vh;
+    width: 98%;
+  }
+
+  aside {
+    height: 90%;
+    width: 98%;
+  }
+}
